@@ -1,6 +1,6 @@
 {
   "$comment": "Source description and the operations interforge relies on. Run `npm run specs:update` after editing.",
-  "source": "https://raw.githubusercontent.com/github/rest-api-description/c6721f32a17a71397ae46be21be90d7f1a173b6e/descriptions/api.github.com/api.github.com.2026-03-10.json",
+  "source": "https://raw.githubusercontent.com/github/rest-api-description/d560905bbf50d79e40d6a006ce2e5834cfd86a31/descriptions/api.github.com/api.github.com.2026-03-10.json",
   "apiVersion": "2026-03-10",
   "operations": [
     "GET /user",
