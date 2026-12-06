@@ -73,7 +73,7 @@
     "ajv-formats": "3.0.1",
     "esbuild": "0.28.2",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "msw": "2.15.0",
     "openapi-backend": "5.26.0",
     "openapi-format": "1.34.0",
