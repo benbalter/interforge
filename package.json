@@ -60,7 +60,7 @@
   "license": "MIT",
   "dependencies": {
     "git-url-parse": "16.1.0",
-    "http-link-header": "1.1.4",
+    "http-link-header": "2.0.0",
     "ky": "2.2.0",
     "openapi-fetch": "0.17.0"
   },
