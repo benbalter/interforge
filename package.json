@@ -59,7 +59,7 @@
   "author": "Ben Balter",
   "license": "MIT",
   "dependencies": {
-    "git-url-parse": "16.1.0",
+    "git-url-parse": "16.1.1",
     "http-link-header": "2.0.0",
     "ky": "2.2.0",
     "openapi-fetch": "0.17.0"
