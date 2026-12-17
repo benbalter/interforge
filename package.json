@@ -61,7 +61,7 @@
   "dependencies": {
     "git-url-parse": "17.0.0",
     "http-link-header": "2.0.0",
-    "ky": "2.2.0",
+    "ky": "2.3.0",
     "openapi-fetch": "0.17.0"
   },
   "devDependencies": {
