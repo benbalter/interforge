@@ -81,7 +81,7 @@
     "openapi-sampler": "1.7.11",
     "openapi-typescript": "7.13.0",
     "prettier": "3.10.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "5.9.3",
     "typescript-eslint": "8.75.0",
     "vitest": "5.1.2"
